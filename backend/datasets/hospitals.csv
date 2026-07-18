@@ -1,0 +1,11 @@
+name,latitude,longitude,address,contact_number,facilities,status
+All India Institute of Medical Sciences (AIIMS),28.5672,77.2100,"Ansari Nagar, New Delhi","+91-11-26588500","ICU;Ventilator;Emergency;Trauma Center;Pulmonology",Active
+Safdarjung Hospital,28.5663,77.2072,"Ansari Nagar East, New Delhi","+91-11-26730000","ICU;Ventilator;Emergency;Pediatrics;General Medicine",Active
+Dr. Ram Manohar Lohia Hospital (RML),28.6253,77.2016,"Baba Kharak Singh Marg, Connaught Place, New Delhi","+91-11-23365525","ICU;Emergency;Cardiology;Burn Unit",Active
+Max Super Speciality Hospital (Saket),28.5283,77.2198,"1 & 2, Press Enclave Road, Saket, New Delhi","+91-11-26515050","ICU;Ventilator;Emergency;Pulmonology;Advanced Diagnostics",Active
+Fortis Flt. Lt. Rajan Dhall Hospital,28.5312,77.1601,"Sector B, Pocket 1, Vasant Kunj, New Delhi","+91-11-42776222","ICU;Ventilator;Emergency;Physiotherapy",Active
+Sir Ganga Ram Hospital,28.6385,77.1897,"Sir Ganga Ram Hospital Marg, Rajinder Nagar, New Delhi","+91-11-25750000","ICU;Ventilator;Emergency;Pediatrics;Pulmonology",Active
+Lok Nayak Jai Prakash Narayan Hospital (LNJP),28.6366,77.2404,"Jawaharlal Nehru Marg, near Delhi Gate, New Delhi","+91-11-23232400","ICU;Emergency;General Ward;Pediatrics",Active
+Apollo Hospitals Indraprastha,28.5358,77.2872,"Sarita Vihar, Delhi Mathura Road, New Delhi","+91-11-26925858","ICU;Ventilator;Emergency;Trauma;Organ Transplant",Active
+Fortis Escorts Heart Institute,28.5606,77.2737,"Okhla Road, New Friends Colony, New Delhi","+91-11-26825000","ICU;Emergency;Cardiology;Cardiac Surgery",Active
+BLK-Max Super Speciality Hospital,28.6416,77.1802,"Pusa Rd, Radha Soami Satsang, Rajendra Place, New Delhi","+91-11-30403040","ICU;Ventilator;Emergency;Oncology;Pulmonology",Active

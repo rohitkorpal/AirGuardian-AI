@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+build/
+# Environment & Key files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.cert
+*creds*
+*secret*
+secrets/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+
+# IDEs & System
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+cd backend 
+..\venv\Scripts\python.exe -m uvicorn main:app --reload
+
+# 1. Navigate to the frontend directory
+cd frontend
+
+# 2. Start the Next.js development server
+cmd then 
+
+npm run dev
+
