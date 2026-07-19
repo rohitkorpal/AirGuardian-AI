@@ -1,3 +1,4 @@
+<img width="1915" height="983" alt="Screenshot 2026-07-18 155836" src="https://github.com/user-attachments/assets/70a9a45f-c1ba-458d-9361-bacf6546ba88" />
 # AirGuardian AI
 ### Delhi Air Quality & Public Health Companion
 
